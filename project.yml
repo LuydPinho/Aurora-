@@ -1,0 +1,32 @@
+name: AURORA
+options:
+  bundleIdPrefix: com.aurora
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  AURORA:
+    type: application
+    platform: iOS
+    sources: [AURORA]
+    info:
+      path: AURORA/Info.plist
+      properties:
+        CFBundleDisplayName: AURORA
+        CFBundleShortVersionString: "2.0"
+        CFBundleVersion: "1"
+        UILaunchScreen: {}
+        UIBackgroundModes: [audio]
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        UISupportedInterfaceOrientations~ipad: [UIInterfaceOrientationPortrait, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        NSAppleMusicUsageDescription: "O AURORA precisa acessar sua biblioteca de música para listar e tocar suas músicas."
+        LSSupportsOpeningDocumentsInPlace: false
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.aurora.luyd
+        MARKETING_VERSION: "2.0"
+        CURRENT_PROJECT_VERSION: "1"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SWIFT_VERSION: "5.9"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        GENERATE_INFOPLIST_FILE: NO
